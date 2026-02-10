@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Ticket - Airline Booking</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <header>
+        <div class="logo">
+            <i class="fas fa-plane-departure"></i>
+            Airline Booking
+        </div>
+        <nav>
+            <ul>
+                <li><a href="/">Home</a></li>
+                <li><a href="/flights">View Flights</a></li>
+                <li><a href="/book" class="active">Book Ticket</a></li>
+                <li><a href="/cancel">Cancel Ticket</a></li>
+                <li><a href="/logout">Logout</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <div class="card">
+            <h1><i class="fas fa-plane"></i> Book Ticket</h1>
+            <form action="/book" method="POST">
+                <div class="input-group">
+                    <label for="passenger">Passenger Name</label>
+                    <div class="input-wrapper">
+                        <i class="fas fa-user icon"></i>
+                        <input type="text" id="passenger" name="passenger" placeholder="Arun Kumar" required>
+                    </div>
+                </div>
+                <div class="input-group">
+                    <label for="flight">Select Flight</label>
+                    <div class="input-wrapper">
+                        <i class="fas fa-clipboard-list icon"></i>
+                        <select id="flight" name="flight" required>
+                            <option value="" disabled selected>Select a flight</option>
+                            <option value="Chennai -> Delhi">Chennai -> Delhi (10:00 AM)</option>
+                            <option value="Mumbai -> Bangalore">Mumbai -> Bangalore (1:30 PM)</option>
+                            <option value="Hyderabad -> Kolkata">Hyderabad -> Kolkata (6:00 PM)</option>
+                            <option value="Bangalore -> Pune">Bangalore -> Pune (8:00 AM)</option>
+                            <option value="Delhi -> Mumbai">Delhi -> Mumbai (11:30 AM)</option>
+                            <option value="Kolkata -> Chennai">Kolkata -> Chennai (2:00 PM)</option>
+                            <option value="Pune -> Hyderabad">Pune -> Hyderabad (4:45 PM)</option>
+                            <option value="Ahmedabad -> Jaipur">Ahmedabad -> Jaipur (7:15 AM)</option>
+                            <option value="Lucknow -> Delhi">Lucknow -> Delhi (3:30 PM)</option>
+                            <option value="Goa -> Mumbai">Goa -> Mumbai (9:20 PM)</option>
+                        </select>
+                    </div>
+                </div>
+                <button type="submit">Confirm Booking</button>
+            </form>
+        </div>
+    </main>
+</body>
+
+</html>

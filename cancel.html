@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cancel Ticket - Airline Booking</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <header>
+        <div class="logo">
+            <i class="fas fa-plane-departure"></i>
+            Airline Booking
+        </div>
+        <nav>
+            <ul>
+                <li><a href="/">Home</a></li>
+                <li><a href="/flights">View Flights</a></li>
+                <li><a href="/book">Book Ticket</a></li>
+                <li><a href="/cancel" class="active">Cancel Ticket</a></li>
+                <li><a href="/logout">Logout</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <div class="card">
+            <h1><i class="fas fa-plane-slash"></i> Cancel Ticket</h1>
+            <p style="margin-bottom: 2rem; color: var(--text-muted);">Please enter your booking reference to process the
+                cancellation.</p>
+            <form action="/cancel" method="POST">
+                <div class="input-group">
+                    <label for="reference">Booking Reference</label>
+                    <div class="input-wrapper">
+                        <i class="fas fa-hashtag icon"></i>
+                        <input type="text" id="reference" name="reference" placeholder="e.g. AB12345" required>
+                    </div>
+                </div>
+                <div class="input-group">
+                    <label for="reason">Reason (Optional)</label>
+                    <div class="input-wrapper">
+                        <i class="fas fa-comment-dots icon"></i>
+                        <input type="text" id="reason" name="reason" placeholder="Why are you cancelling?">
+                    </div>
+                </div>
+                <button type="submit" style="background: #dc2626;">Process Cancellation</button>
+            </form>
+        </div>
+    </main>
+</body>
+
+</html>

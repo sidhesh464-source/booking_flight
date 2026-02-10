@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Booking Confirmed - Airline Booking</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <header>
+        <div class="logo">
+            <i class="fas fa-plane-departure"></i>
+            Airline Booking
+        </div>
+        <nav>
+            <ul>
+                <li><a href="/">Home</a></li>
+                <li><a href="/flights">View Flights</a></li>
+                <li><a href="/book">Book Ticket</a></li>
+                <li><a href="/cancel">Cancel Ticket</a></li>
+                <li><a href="/logout">Logout</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <div class="card">
+            <i class="fas fa-check-circle success-icon"></i>
+            <h1>Booking Confirmed</h1>
+            <p>Your ticket has been successfully booked!</p>
+
+            <div class="details-box">
+                <div class="details-row">
+                    <span class="details-label">Passenger:</span>
+                    <span class="details-value">Arun Kumar</span>
+                </div>
+                <div class="details-row">
+                    <span class="details-label">Flight:</span>
+                    <span class="details-value">Chennai -> Delhi (10:00 AM)</span>
+                </div>
+                <div class="details-row">
+                    <span class="details-label">Booking Reference:</span>
+                    <span class="details-value">AB12345</span>
+                </div>
+            </div>
+
+            <button onclick="window.location.href='/menu'" style="margin-top: 2rem;">Back to Menu</button>
+        </div>
+    </main>
+</body>
+
+</html>
